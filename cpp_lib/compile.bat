@@ -1,0 +1,1 @@
+g++ ./luarun.cpp -shared -I./include/ -L./lib/ -llua -o lua.dll 
